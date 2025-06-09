@@ -38,7 +38,7 @@ Each “scene” is technically part of one apartment-level scene, but functiona
 ```mermaid
 graph TD
     Start(Hallway Spawn) --> AccessLivingRoom[Player Enters Living Room Freely]
-    AccessLivingRoom --> DestroyPhase1[Destroy Objects in Hallway + Living Room]
+    AccessLivingRoom --> DestroyPhase1[Destroy Objects in Living Room]
     DestroyPhase1 -->|Unlock| Bedroom
     Bedroom -->|Trigger| ChaserSpawn(Human Spawns)
     Bedroom --> BedroomDestruction[Destroy More Objects]
