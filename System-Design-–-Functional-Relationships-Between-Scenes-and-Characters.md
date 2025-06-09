@@ -1,0 +1,52 @@
+## Overview  
+This system design outlines the functional relationships between the core characters (player cat, human chaser) and the evolving structure of the game world (scenes/rooms) as the player progresses. The design focuses on the flow of gameplay from room to room, conditions for progression, and interactions between player and NPC.
+
+---
+
+## 🐾 Characters
+
+### 1. Cat (Player)
+- Starts in the hallway.
+- Can explore and interact with destructible objects.
+- Progresses by destroying a set number of objects per room.
+- Triggers room unlocks and human chaser spawn.
+
+### 2. Human (Chaser)
+- Only spawns once the player unlocks the bedroom.
+- Actively chases the cat after spawning.
+- If the cat is caught, the game resets to the beginning.
+- Does not appear before the bedroom is unlocked.
+
+---
+
+## 🗺️ Scenes / Rooms
+
+Each “scene” is technically part of one apartment-level scene, but functionally treated as separate zones or rooms with gates (locked doors) between them.
+
+| Room         | Entry Condition                            | Exit Condition / Unlock Trigger          |
+|--------------|---------------------------------------------|------------------------------------------|
+| **Hallway**      | Default starting location                   | Destroy objects to unlock Living Room    |
+| **Living Room**  | Unlocked after hallway destruction quota    | Destroy objects to unlock Bedroom        |
+| **Bedroom**      | Unlock spawns human chaser                  | Destroy objects to unlock next room      |
+| **Kitchen/etc.** | Progressively unlocked via object destruction | Final score unlocks Apartment Exit      |
+| **Exit**         | Only unlocked at final score threshold      | Player must reach this room to win       |
+
+---
+
+## 🔄 Gameplay Flow (Functional Logic)
+
+```mermaid
+graph TD
+    Start(Hallway Start) --> Hallway[Destroy Objects in Hallway]
+    Hallway -->|Unlock| LivingRoom
+    LivingRoom --> LivingRoomDestruction[Destroy Objects in Living Room]
+    LivingRoomDestruction -->|Unlock| Bedroom
+    Bedroom -->|Trigger| ChaserSpawn(Human Spawns)
+    Bedroom --> BedroomDestruction[Destroy More Objects]
+    BedroomDestruction -->|Unlock| MoreRooms
+    MoreRooms --> FinalDestruction[Destroy Enough to Reach Final Score]
+    FinalDestruction --> ExitDoor[Exit Door Unlocks]
+    ExitDoor --> Victory[Player Escapes]
+    ChaserSpawn --> ChaseLogic(Human Chases Cat)
+    ChaseLogic -->|If caught| Reset(Start)
+
