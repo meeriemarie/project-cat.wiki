@@ -3,7 +3,7 @@ This system design outlines the functional relationships between the core charac
 
 ---
 
-## 🐾 Characters
+##  Characters
 
 ### 1. Cat (Player)
 - Starts in the hallway.
@@ -19,7 +19,7 @@ This system design outlines the functional relationships between the core charac
 
 ---
 
-## 🗺️ Scenes / Rooms
+##  Scenes / Rooms
 
 Each “scene” is technically part of one apartment-level scene, but functionally treated as separate zones or rooms with gates (locked doors) between them.
 
@@ -33,7 +33,7 @@ Each “scene” is technically part of one apartment-level scene, but functiona
 
 ---
 
-## 🔄 Gameplay Flow (Functional Logic)
+##  Gameplay Flow (Functional Logic)
 
 ```mermaid
 graph TD
