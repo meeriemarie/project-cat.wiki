@@ -15,7 +15,7 @@ This system design outlines the functional relationships between the core charac
 - Only spawns once the player unlocks the bedroom.
 - Actively chases the cat after spawning.
 - If the cat is caught, the game resets to the beginning.
-- Does not appear before the bedroom is unlocked.
+- Does not appear before the bedroom is unlocked so the player can familiarize themselves with the game.
 
 ---
 
@@ -26,9 +26,9 @@ Each “scene” is technically part of one apartment-level scene, but functiona
 | Room         | Entry Condition                            | Exit Condition / Unlock Trigger          |
 |--------------|---------------------------------------------|------------------------------------------|
 | **Hallway**      | Default starting location                   | Destroy objects to unlock Living Room    |
-| **Living Room**  | Unlocked after hallway destruction quota    | Destroy objects to unlock Bedroom        |
+| **Living Room**  | Unlocked from the start                     | Destroy objects to unlock Bedroom        |
 | **Bedroom**      | Unlock spawns human chaser                  | Destroy objects to unlock next room      |
-| **Kitchen/etc.** | Progressively unlocked via object destruction | Final score unlocks Apartment Exit      |
+| **Additional rooms** | Progressively unlocked via object destruction | Final score unlocks Apartment Exit      |
 | **Exit**         | Only unlocked at final score threshold      | Player must reach this room to win       |
 
 ---
