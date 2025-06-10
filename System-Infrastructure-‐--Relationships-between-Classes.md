@@ -3,3 +3,4 @@ The game is built with modular, component-based architecture in Unity. Each game
 
 ---
 
+## Class Relationship Diagram
