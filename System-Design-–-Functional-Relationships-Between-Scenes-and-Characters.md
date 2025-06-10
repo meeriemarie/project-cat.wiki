@@ -42,7 +42,8 @@ graph TD
     DestroyPhase1 -->|Unlock| Bedroom
     Bedroom -->|Trigger| ChaserSpawn(Human Spawns)
     Bedroom --> BedroomDestruction[Destroy More Objects]
-    BedroomDestruction -->|Unlock| MoreRooms
+    BedroomDestruction -->|Unlock| MoreRooms 
+    MoreRooms --> |Trigger| ChaserSpawn(Dog Spawns)
     MoreRooms --> FinalDestruction[Destroy Enough to Reach Final Score]
     FinalDestruction --> ExitDoor[Exit Door Unlocks]
     ExitDoor --> Victory[Player Escapes]
