@@ -61,6 +61,8 @@ class InteractableObject {
   +Play sound/animation
 }
 
+```
+
 class ChaserBase {
   <<abstract>>
   +Patrol & detect
