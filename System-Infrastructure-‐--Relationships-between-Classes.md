@@ -23,6 +23,10 @@ class AudioManager {
 class UIManager {
   +Update HUD
 }
+```
+
+```mermaid
+classDiagram
 
 class RoomManager {
   +Manage room layout
@@ -54,14 +58,16 @@ class PlayerController {
 class CameraController {
   +Follow PlayerController
 }
+```
+
+```mermaid
+classDiagram
 
 class InteractableObject {
   +React to interaction
   +Assign points to ScoreManager
   +Play sound/animation
 }
-
-```
 
 class ChaserBase {
   <<abstract>>
