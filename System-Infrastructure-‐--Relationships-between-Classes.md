@@ -35,6 +35,10 @@ class RoomManager {
   +Trigger unlocks
 }
 
+class Room {
+  +Room type
+}
+
 class ProceduralSpawner {
   +Spawn interactables per room type
 }
@@ -58,14 +62,6 @@ class DogChaser {
   +Fast, can dash
 }
 
-class DetectionZone {
-  +Sense PlayerController
-}
-
-class AnimationHandler {
-  +Handle animations
-}
-
 class AudioManager {
   +Play SFX & BGM
 }
@@ -73,6 +69,12 @@ class AudioManager {
 class UIManager {
   +Update HUD
 }
+
+GameManager --> ScoreManager
+GameManager --> RoomManager
+
+RoomManager --> Room
+RoomManager --> ProceduralSpawner 
 
 ChaserBase <|-- HumanChaser
 ChaserBase <|-- DogChaser
