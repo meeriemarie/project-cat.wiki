@@ -11,6 +11,19 @@ class GameManager {
   +Handle game states
 }
 
+class AudioManager {
+  +Play SFX & BGM
+}
+
+class UIManager {
+  +Update HUD
+}
+
+class RoomManager {
+  +Manage room layout
+  +Trigger unlocks
+}
+
 class PlayerController {
   +Handle movement
   +Interact with InteractableObject
@@ -25,11 +38,6 @@ class CameraController {
 class ScoreManager {
   +Track points
   +Notify GameManager
-}
-
-class RoomManager {
-  +Manage room layout
-  +Trigger unlocks
 }
 
 class Room {
@@ -57,14 +65,6 @@ class HumanChaser {
 
 class DogChaser {
   +Fast, can dash
-}
-
-class AudioManager {
-  +Play SFX & BGM
-}
-
-class UIManager {
-  +Update HUD
 }
 
 RoomManager --> Room
