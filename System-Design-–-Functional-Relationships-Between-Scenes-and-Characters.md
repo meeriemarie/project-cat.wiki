@@ -11,12 +11,17 @@ This system design outlines the functional relationships between the core charac
 - Progresses by destroying a set number of objects per room.
 - Triggers room unlocks and human chaser spawn.
 
-### 2. Human (Chaser)
+### 2. Human (Chaser #1)
 - Only spawns once the player unlocks the bedroom.
 - Actively chases the cat after spawning.
 - If the cat is caught, the game resets to the beginning.
 - Does not appear before the bedroom is unlocked so the player can familiarize themselves with the game.
 
+### 3. Dog (Chaser #2)
+- Only Spawns once the player unlocks more rooms (mid/late-game).
+- Faster than the Human and operates on simpler, aggressive AI.
+- If the cat is caught, the game resets to the beginning.
+- Does not appear before mid/late-game milestone so the player can familiarize themselves with the Human (Chaser #1).
 ---
 
 ##  Scenes / Rooms
