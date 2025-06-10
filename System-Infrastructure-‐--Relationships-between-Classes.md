@@ -9,9 +9,6 @@ classDiagram
 
 class GameManager {
   +Handle game states
-  +References PlayerController
-  +References ScoreManager
-  +References UIManager
 }
 
 class PlayerController {
@@ -72,6 +69,7 @@ class UIManager {
 
 GameManager --> ScoreManager
 GameManager --> RoomManager
+GameManager --> UIManager
 
 RoomManager --> Room
 RoomManager --> ProceduralSpawner 
