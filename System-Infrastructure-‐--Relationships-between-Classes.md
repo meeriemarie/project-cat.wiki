@@ -74,29 +74,6 @@ class UIManager {
   +Update HUD
 }
 
-GameManager --> PlayerController
-GameManager --> ScoreManager
-GameManager --> UIManager
-PlayerController --> InteractableObject
-PlayerController --> ScoreManager
-CameraController --> PlayerController
-ScoreManager --> GameManager
-RoomManager --> ScoreManager
-RoomManager --> ProceduralSpawner
-ProceduralSpawner --> InteractableObject
-InteractableObject --> ScoreManager
-InteractableObject --> AudioManager
-InteractableObject --> AnimationHandler
 ChaserBase <|-- HumanChaser
 ChaserBase <|-- DogChaser
-ChaserBase --> DetectionZone
-ChaserBase --> AnimationHandler
-ChaserBase --> AudioManager
-DetectionZone --> PlayerController
-AnimationHandler --> PlayerController
-AnimationHandler --> HumanChaser
-AnimationHandler --> DogChaser
-AudioManager --> PlayerController
-UIManager --> GameManager
-UIManager --> ScoreManager
 ```
