@@ -31,6 +31,9 @@ class Room {
 class ProceduralSpawner {
   +Spawn interactables per room type
 }
+
+RoomManager --> Room
+RoomManager --> ProceduralSpawner 
 ```
 
 ```mermaid
@@ -70,9 +73,6 @@ class HumanChaser {
 class DogChaser {
   +Fast, can dash
 }
-
-RoomManager --> Room
-RoomManager --> ProceduralSpawner 
 
 ChaserBase <|-- HumanChaser
 ChaserBase <|-- DogChaser
