@@ -13,7 +13,6 @@ class GameManager {
 
 class ScoreManager {
   +Track points
-  +Notify GameManager
 }
 
 class AudioManager {
