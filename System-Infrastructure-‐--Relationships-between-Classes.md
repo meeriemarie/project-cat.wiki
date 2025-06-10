@@ -24,6 +24,14 @@ class RoomManager {
   +Trigger unlocks
 }
 
+class Room {
+  +Room type
+}
+
+class ProceduralSpawner {
+  +Spawn interactables per room type
+}
+
 class PlayerController {
   +Handle movement
   +Interact with InteractableObject
@@ -38,14 +46,6 @@ class CameraController {
 class ScoreManager {
   +Track points
   +Notify GameManager
-}
-
-class Room {
-  +Room type
-}
-
-class ProceduralSpawner {
-  +Spawn interactables per room type
 }
 
 class InteractableObject {
