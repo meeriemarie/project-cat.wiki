@@ -67,10 +67,6 @@ class UIManager {
   +Update HUD
 }
 
-GameManager --> ScoreManager
-GameManager --> RoomManager
-GameManager --> UIManager
-
 RoomManager --> Room
 RoomManager --> ProceduralSpawner 
 
