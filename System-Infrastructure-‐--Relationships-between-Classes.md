@@ -31,6 +31,10 @@ class Room {
 class ProceduralSpawner {
   +Spawn interactables per room type
 }
+```
+
+```mermaid
+classDiagram
 
 class PlayerController {
   +Handle movement
