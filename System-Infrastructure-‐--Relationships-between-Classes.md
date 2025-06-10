@@ -22,6 +22,10 @@ class AudioManager {
 class UIManager {
   +Update HUD
 }
+
+GameManager --> ScoreManager
+GameManager --> AudioManager
+GameManager --> UIManager
 ```
 
 ```mermaid
