@@ -11,6 +11,11 @@ class GameManager {
   +Handle game states
 }
 
+class ScoreManager {
+  +Track points
+  +Notify GameManager
+}
+
 class AudioManager {
   +Play SFX & BGM
 }
@@ -48,11 +53,6 @@ class PlayerController {
 
 class CameraController {
   +Follow PlayerController
-}
-
-class ScoreManager {
-  +Track points
-  +Notify GameManager
 }
 
 class InteractableObject {
