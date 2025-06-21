@@ -21,7 +21,6 @@ class AudioManager {
 
 GameManager --> ScoreManager
 GameManager --> AudioManager
-GameManager --> UIManager
 ```
 
 ```mermaid
