@@ -19,10 +19,6 @@ class AudioManager {
   +Play SFX & BGM
 }
 
-class UIManager {
-  +Update HUD
-}
-
 GameManager --> ScoreManager
 GameManager --> AudioManager
 GameManager --> UIManager
